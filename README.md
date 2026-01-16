@@ -4,8 +4,8 @@ Aplikasi CRUD sederhana menggunakan Flutter dengan backend Firebase Firestore da
 
 ## Dibuat Oleh
 Nama : Susi Martini  
-NIM  : (isi NIM kamu)  
-Kelas: (isi kelas kamu)
+NIM  : 23552011178 
+Kelas: TIF K 23B
 
 ## Fitur
 - Create data produk
