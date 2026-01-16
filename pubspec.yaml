@@ -1,0 +1,18 @@
+
+name: flutter_crud_cloud
+description: Flutter CRUD Cloud Storage Example
+version: 1.0.0
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: any
+  cloud_firestore: any
+  firebase_storage: any
+  image_picker: any
+
+flutter:
+  uses-material-design: true
